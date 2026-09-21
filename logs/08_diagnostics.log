@@ -1,0 +1,13 @@
+[2026-09-19 03:48:35] RES local condition number: max = 13.41 | n > 30: 0 
+[2026-09-19 03:48:35] COM local condition number: max = 4.11 | n > 30: 0 
+[2026-09-19 03:48:35] No local condition number exceeds 30 for either model -- no term dropped from local to global (plan sec10). 
+[2026-09-19 03:48:35] Local condition number map written to outputs/figures/local_condition_number_map.png 
+[2026-09-19 03:48:36] Ward adjacency: islands (zero neighbours): 0 
+[2026-09-19 03:48:36] RES residual Moran's I: 0.067 p = 0.00124 (target: below prior Fit 1 value 0.0146, p=0.080) 
+[2026-09-19 03:48:36] COM residual Moran's I: 0.0606 p = 0.00333 
+[2026-09-19 03:48:36]                      run_id model bandwidth_value bandwidth_selection    kernel
+1 RES_pooled_20260919031942   RES        91.00356                  CV bisquared
+2 RES_pooled_20260919032133   RES        91.00356                  CV bisquared
+3 COM_pooled_20260919033053   COM       342.00002                  CV bisquared 
+[2026-09-19 03:48:36] Bandwidths differ between outcomes as expected (plan sec10) -- RES and COM select different CV bandwidths, each traceable to its run_id in fit_registry.csv. 
+[2026-09-19 03:48:36] 08_diagnostics.R complete. 

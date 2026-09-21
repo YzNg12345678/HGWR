@@ -1,0 +1,41 @@
+[2026-09-19 03:21:57] RES_pooled_20260919032133: bw=91.0036 | runtime=23.5s 
+[2026-09-19 03:30:53] RES bootstrap ( 199 rounds): 8.9 sec 
+[2026-09-19 03:31:17] COM_pooled_20260919033053: bw=342 | runtime=23.9s 
+[2026-09-19 03:37:57] COM bootstrap ( 199 rounds): 6.7 sec 
+[2026-09-19 03:37:57] Bonferroni alpha (m=3): 0.0167 
+[2026-09-19 03:37:57] # A tibble: 8 × 5
+  model term                  p_ftest p_boot verdict                        
+  <chr> <chr>                   <dbl>  <dbl> <chr>                          
+1 RES   Intercept             1.86e+0     NA not tested (nuisance term)     
+2 RES   centrality_weighted   1.16e+2     NA null (neither test significant)
+3 RES   pct_flats             1.94e+3     NA null (neither test significant)
+4 RES   residential_turnover  1.92e-7     NA null (neither test significant)
+5 COM   Intercept             1.76e+0     NA not tested (nuisance term)     
+6 COM   centrality_weighted   1.37e+2     NA null (neither test significant)
+7 COM   pct_mixed_nondwelling 1.61e+3     NA null (neither test significant)
+8 COM   employment_density    4.65e-7     NA null (neither test significant) 
+[2026-09-19 03:37:57] 06_hgwr_fits.R complete. Stage-1 GLSW F-test + bootstrap screen only (plan sec12's fast path) -- no Stage-2 local-coefficient refit run here. 
+
+[CORRECTION -- see DECISIONS.md D17] The GLSW results table printed above this line was wrong:
+fit$f_test list structure was misread (one vector per TERM containing [F,df1,df2,p], not one
+vector per statistic across terms), and spatial_hetero_test()'s $pv is unnamed (name-indexing
+silently returned all-NA). Corrected extraction below. COM's bootstrap also had 4/199 rounds
+return NA internally (hgwrr does not guard its own p-value mean() with na.rm); recomputed COM's
+p-values by hand from boot$t/boot$t0 with na.rm=TRUE (195 valid rounds), consistent with the
+formula reverse-engineered from RES's already-correct case (pv[j] = mean(t[,j] >= t0[j])).
+
+Corrected GLSW F-test + bootstrap results (outputs/tables/hgwr_glsw_results.csv):
+  RES centrality_weighted:  F-test p=1.01e-20 | bootstrap p=0.628 -> FLAGGED NEAR-MISS (F-test only)
+  RES pct_flats:            F-test p=2.98e-19 | bootstrap p=0.598 -> FLAGGED NEAR-MISS (F-test only)
+  RES residential_turnover: F-test p=1.92e-07 | bootstrap p=0.744 -> FLAGGED NEAR-MISS (F-test only)
+  COM centrality_weighted:  F-test p=3.99e-07 | bootstrap p=0.503 -> FLAGGED NEAR-MISS (F-test only)
+  COM pct_mixed_nondwelling:F-test p=8.01e-04 | bootstrap p=0.338 -> FLAGGED NEAR-MISS (F-test only)
+  COM employment_density:   F-test p=4.65e-07 | bootstrap p=0.492 -> FLAGGED NEAR-MISS (F-test only)
+
+All 6 local terms across both models land in the SAME bucket: F-test rejects strict homogeneity
+(huge power at n=2720), bootstrap does not confirm genuine spatial heterogeneity. Per plan sec8's
+concordance rule, none are CONFIRMED and none are rounded to a clean null -- all are flagged
+near-misses. Also note: COM's CV-selected bandwidth is 342 nearest neighbours out of J=680 (50%
+of all wards) -- a very smooth, close-to-global bandwidth. Technical guide sec10/14's own failure
+table flags bandwidth-approaching-n-groups as "no detectable heterogeneity, or over-smoothed" and
+recommends checking against yearly fits (step 07) -- worth doing before drawing conclusions.

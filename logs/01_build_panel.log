@@ -1,0 +1,27 @@
+[2026-09-19 02:12:14] Study years included: 2021, 2022, 2023, 2025 
+[2026-09-19 02:12:14] Ward geography pinned: WD22 | J = 680 (expected 680 ) 
+[2026-09-19 02:12:18] Historical file months: 202008..202407 
+[2026-09-19 02:12:18] Recent file months: 202409..202608 
+[2026-09-19 02:12:20] Monthly RES/COM totals written to data/interim/monthly_outcome_totals.csv for visual step-change check. 
+[2026-09-19 02:12:20] LSOAs in crime file with no ward match (outside London, dropped): 0 
+[2026-09-19 02:12:21] Crime panel assembled: 2720 ward-year rows, RES total = 146079 COM total = 61696 
+[2026-09-19 02:15:42] Buildings joined to wards: 1430397 of 1430397 distinct buildings (some may fall outside all 680 ward polygons -- edge buffer/coastline). 
+[2026-09-19 02:15:43] Covariate missingness: 
+[2026-09-19 02:15:43]   ward_code: 0 / 680 
+[2026-09-19 02:15:43]   area_km2: 0 / 680 
+[2026-09-19 02:15:43]   dwellings: 0 / 680 
+[2026-09-19 02:15:43]   pct_flats: 0 / 680 
+[2026-09-19 02:15:43]   residential_turnover: 0 / 680 
+[2026-09-19 02:15:43]   pct_social_rented: 0 / 680 
+[2026-09-19 02:15:43]   resident_density: 0 / 680 
+[2026-09-19 02:15:43]   employed_residents: 0 / 680 
+[2026-09-19 02:15:43]   deprivation: 0 / 680 
+[2026-09-19 02:15:43]   pct_mixed_dwelling: 0 / 680 
+[2026-09-19 02:15:43]   pct_mixed_nondwelling: 0 / 680 
+[2026-09-19 02:15:43]   premises: 0 / 680 
+[2026-09-19 02:15:43]   employment_density: 0 / 680 
+[2026-09-19 02:15:43]   premises_density: 0 / 680 
+[2026-09-19 02:15:43] Wards excluded from RES model (dwellings==0 or NA): 0 
+[2026-09-19 02:15:43] Wards excluded from COM model (premises==0 or NA): 0 
+[2026-09-19 02:15:43] Panel written: data/processed/panel.rds -- 2720 rows, 20 columns 
+[2026-09-19 02:15:43] 01_build_panel.R complete. 

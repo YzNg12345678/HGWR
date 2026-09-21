@@ -1,0 +1,75 @@
+seed: 42
+
+paths:
+  crime_hist:  "/Users/recovery/Documents/Publication/MPS LSOA Level Crime (Historical) (1).csv"
+  crime_recent: "/Users/recovery/Documents/Publication/MPS LSOA Level Crime (most recent 24 months) (1).csv"
+  lsoa_ward_lad_lookup: "/Users/recovery/Documents/Publication/Lower_Layer_Super_Output_Area_(2021)_to_Ward_(2022)_to_LAD_(2022)_Lookup_in_England_and_Wales_v3.csv"
+  wards: "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/boundary/London-wards_ESRI/ldn_wards_2022.gpkg"
+  boroughs_boundary: "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/boundary/borough/London_Borough_Excluding_MHW.shp"
+  households:  "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/socio-wards/ts041-number-of-households.csv"   # dwelling proxy -- see DECISIONS.md D1
+  tenure_social_rent: "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/socio-wards/RM140-tenure-by-occu.csv"
+  residential_turnover: "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/socio-wards/ts019.csv"
+  accommodation_type: "/Users/recovery/Documents/Publication/hgwr_burglary_study/data/raw/fetched/ts044_accommodation_ward.csv"   # freshly fetched, full 2022-ward coverage -- see DECISIONS.md D5
+  population_density: "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/socio-wards/ts006.csv"
+  economic_activity: "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/socio-wards/ts066.csv"   # employment_density proxy -- see DECISIONS.md D7
+  imd2019_lsoa: "/Users/recovery/Documents/Publication/hgwr_burglary_study/data/raw/fetched/imd2019_file7_lsoa.csv"           # LSOA11 -- see DECISIONS.md D6
+  lsoa11_lsoa21_lookup: "/Users/recovery/Documents/Publication/hgwr_burglary_study/data/raw/fetched/lsoa11_lsoa21_lad22_lookup.csv"
+  buildings: "/Users/recovery/Documents/Publication/paper1_burglary_mixeduse_london/data/raw/verisk_building_features/ukbuildings_6430352/ukbuildings_6430352.gpkg"
+  road_network: "/Users/recovery/Documents/Publication/roads_data_gla/ngd-trn-ntwk_6424889/ngd-trn-ntwk_6424889.gpkg"
+
+years:
+  include: [2021, 2022, 2023, 2025]   # 2024 excluded: 202408 missing from both crime files (11/12 months) -- see DECISIONS.md D10
+                                        # 2026 excluded: trailing partial year (only 202601-202608 in "recent" file), per plan section 3
+  month_coverage:
+    historical_file: ["202008", "202407"]
+    recent_file: ["202409", "202608"]
+    gap: ["202408"]
+
+geography:
+  ward_vintage: "WD22"     # ONS 2022 wards, matches ldn_wards_2022.gpkg + lookup's WD22CD
+  boroughs: all_33          # 32 boroughs + City of London, no exclusion
+  city_of_london_unit_code: "E09000001"   # City of London modelled as ONE unit -- see DECISIONS.md D5
+  ward_count: 680           # 679 ordinary wards + 1 City-of-London unit; confirmed empirically, see DECISIONS.md D5
+
+crs: 27700   # British National Grid throughout
+
+category_map:   # verified empirically against both crime files -- see DECISIONS.md D2
+  "BURGLARY - RESIDENTIAL": RES
+  "RES BURGLARY OF A HOME": RES
+  "RES BURGLARY OF UNCONNECTED BUILDING": RES
+  "DOMESTIC BURGLARY": RES
+  "BURGLARY BUSINESS AND COMMUNITY": COM
+
+commercial_use_classes: [12, 22, 23, 50]   # per plan section 2, verbatim
+commercial_use_labels:
+  12: "RETAIL WITH OFFICE/RESIDENTIAL ABOVE"
+  22: "OFFICE WITH RETAIL ON GROUND FLOOR"
+  23: "RESIDENTIAL WITH RETAIL ON GROUND FLOOR"
+  50: "GENERAL COMMERCIAL - MIXED USE"
+
+centrality:
+  buffer_km: 5
+  betweenness_cutoff_m: 2000   # distance-capped, computationally necessary -- see DECISIONS.md D13
+  class_field: "routehierarchy"   # verified distinct values in road_network -- see DECISIONS.md D3
+  road_class_weights:              # major (A/B/Motorway) vs local/residential, per Hillier & Sahbaz
+    "Motorway": 1.0
+    "A Road Primary": 1.0
+    "A Road": 0.9
+    "B Road": 0.7
+    "Minor Road": 0.4
+    "Local Road": 0.2
+    "Secondary Access Road": 0.15
+    "Restricted Secondary Access Road": 0.15
+    "Local Access Road": 0.1
+    "Restricted Local Access Road": 0.1
+  local_class_values: ["Local Road", "Secondary Access Road", "Restricted Secondary Access Road", "Local Access Road", "Restricted Local Access Road"]
+
+hgwr:
+  bw_selection: "CV"
+  kernel: "bisquared"   # hgwrr 0.6.2's actual spelling, not "bisquare" as plan/guide wrote -- see DECISIONS.md D15
+  max_iters: 25
+  bootstrap_rounds: 199
+  alpha_bonferroni: 0.0167   # m=3 local terms per model, plan sec8
+
+runtime:
+  fit_registry: "logs/fit_registry.csv"

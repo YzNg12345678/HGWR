@@ -1,0 +1,16 @@
+[2026-09-21 03:59:56] RES_robust_yearc_slf_20260921035933: bw=91 | runtime=22.3s 
+[2026-09-21 03:59:56] RES logLik full (SLR, (1+year_c|ward)): 3800.108 
+[2026-09-21 03:59:56] RES logLik reduced (SLF, (1|ward)): 3878.589 
+[2026-09-21 03:59:56] RES LR statistic: -156.963 | boundary-corrected p (0.5*chisq1 + 0.5*chisq2): 1 
+[2026-09-21 04:00:01] COM_robust_yearc_slf_20260921035956: bw=422.3188 | runtime=4.7s 
+[2026-09-21 04:00:01] COM logLik full (SLR, (1+year_c|ward)): 1852.185 
+[2026-09-21 04:00:01] COM logLik reduced (SLF, (1|ward)): 1993.315 
+[2026-09-21 04:00:01] COM LR statistic: -282.258 | boundary-corrected p (0.5*chisq1 + 0.5*chisq2): 1 
+[2026-09-21 04:00:01] # A tibble: 2 × 10
+  model run_id   logLik_full_SLR logLik_reduced_SLF lr_stat p_boundary_corrected
+  <chr> <chr>              <dbl>              <dbl>   <dbl>                <dbl>
+1 RES   RES_rob…           3800.              3879.   -157.                    1
+2 COM   COM_rob…           1852.              1993.   -282.                    1
+# ℹ 4 more variables: slr_var_year_c <dbl>, slr_sd_year_c <dbl>,
+#   fixed_coef_year_c <dbl>, verdict <chr> 
+[2026-09-21 04:00:01] adhoc_yearc_slr_lrt.R complete. 

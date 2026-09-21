@@ -1,0 +1,22 @@
+run_id,timestamp,model,fit_type,bandwidth_value,bandwidth_selection,kernel,max_iters,n_obs,n_groups,seed,runtime_sec,rds_path
+RES_pooled_20260919031942,2026-09-19T03:20:05,RES,pooled,91.0035626533979,CV,bisquared,25,2720,680,42,23.2,outputs/models/hgwr_res_pooled.rds 
+RES_pooled_20260919032133,2026-09-19T03:21:57,RES,pooled,91.0035626533979,CV,bisquared,25,2720,680,42,23.5,outputs/models/hgwr_res_pooled.rds 
+COM_pooled_20260919033053,2026-09-19T03:31:17,COM,pooled,342.000020373861,CV,bisquared,25,2720,680,42,23.9,outputs/models/hgwr_com_pooled.rds 
+RES_yearly2021_20260919034349,2026-09-19T03:44:09,RES,yearly,98.0000124439923,CV,bisquared,25,680,680,42,20.1,outputs/models/yearly/hgwr_res_2021.rds 
+RES_yearly2022_20260919034409,2026-09-19T03:44:30,RES,yearly,91.0000103411846,CV,bisquared,25,680,680,42,20.6,outputs/models/yearly/hgwr_res_2022.rds 
+RES_yearly2023_20260919034430,2026-09-19T03:44:49,RES,yearly,76.9999884808636,CV,bisquared,25,680,680,42,19.1,outputs/models/yearly/hgwr_res_2023.rds 
+RES_yearly2025_20260919034449,2026-09-19T03:45:12,RES,yearly,121.999969553094,CV,bisquared,25,680,680,42,22.4,outputs/models/yearly/hgwr_res_2025.rds 
+COM_yearly2021_20260919034512,2026-09-19T03:45:16,COM,yearly,422.318840439929,CV,bisquared,25,680,680,42,4.3,outputs/models/yearly/hgwr_com_2021.rds 
+COM_yearly2022_20260919034516,2026-09-19T03:45:36,COM,yearly,158.000011951103,CV,bisquared,25,680,680,42,20.4,outputs/models/yearly/hgwr_com_2022.rds 
+COM_yearly2023_20260919034536,2026-09-19T03:45:52,COM,yearly,397.000003051452,CV,bisquared,25,680,680,42,15.8,outputs/models/yearly/hgwr_com_2023.rds 
+COM_yearly2025_20260919034552,2026-09-19T03:45:57,COM,yearly,422.318840439929,CV,bisquared,25,680,680,42,4.4,outputs/models/yearly/hgwr_com_2025.rds 
+RES_robust_rawrate_20260919035125,2026-09-19T03:51:25,RES,robustness_rawrate,91.9587444741976,CV,bisquared,25,2720,680,42,17.2,outputs/models/robustness/hgwr_res_rawrate.rds 
+COM_robust_rawrate_20260919040026,2026-09-19T04:00:26,COM,robustness_rawrate,329.999977489194,CV,bisquared,25,2720,680,42,25.1,outputs/models/robustness/hgwr_com_rawrate.rds 
+RES_robust_centrality_raw_20260919040503,2026-09-19T04:05:03,RES,robustness_centrality_raw,90.9999987466563,CV,bisquared,25,2720,680,42,24.5,outputs/models/robustness/hgwr_res_centrality_raw.rds 
+RES_robust_centrality_local_20260919040527,2026-09-19T04:05:27,RES,robustness_centrality_local,89.9999995128736,CV,bisquared,25,2720,680,42,24.4,outputs/models/robustness/hgwr_res_centrality_local.rds 
+COM_robust_centrality_raw_20260919040550,2026-09-19T04:05:50,COM,robustness_centrality_raw,342.000013024799,CV,bisquared,25,2720,680,42,22.5,outputs/models/robustness/hgwr_com_centrality_raw.rds 
+COM_robust_centrality_local_20260919040558,2026-09-19T04:05:58,COM,robustness_centrality_local,422.318840439929,CV,bisquared,25,2720,680,42,7.8,outputs/models/robustness/hgwr_com_centrality_local.rds 
+RES_robust_fixedbw_20260919040604,2026-09-19T04:06:04,RES,robustness_fixedbw,342.000020373861,fixed(=COM CV bw),bisquared,25,2720,680,42,6.1,outputs/models/robustness/hgwr_res_fixedbw.rds 
+COM_robust_fixedbw_20260919040611,2026-09-19T04:06:11,COM,robustness_fixedbw,91.0035626533979,fixed(=RES CV bw),bisquared,25,2720,680,42,7.2,outputs/models/robustness/hgwr_com_fixedbw.rds 
+RES_robust_yearc_slf_20260921035933,2026-09-21T03:59:56,RES,robustness_yearc_slf,91.0000172086402,CV,bisquared,25,2720,680,42,22.3,outputs/models/robustness/hgwr_res_yearc_slf.rds 
+COM_robust_yearc_slf_20260921035956,2026-09-21T04:00:01,COM,robustness_yearc_slf,422.318840439929,CV,bisquared,25,2720,680,42,4.7,outputs/models/robustness/hgwr_com_yearc_slf.rds 

@@ -1,0 +1,7 @@
+[2026-09-19 02:16:09] Loaded cached simplified road network. 
+[2026-09-19 02:16:16] Edges with ambiguous routehierarchy after smoothing (default weight applied): 105082 / 429977 -- see DECISIONS.md D14 
+[2026-09-19 02:17:20] Full-network betweenness (cutoff 2000 m): 1.1 sec 
+[2026-09-19 02:17:35] Local-subgraph betweenness (cutoff 2000 m): 11.2 sec | subgraph: 266010 nodes, 232019 edges 
+[2026-09-19 02:19:48] Wards with no local-class road segment (centrality_local = NA): 0 
+[2026-09-19 02:19:48] Centrality joined into panel. Missingness -- raw: 0 weighted: 0 local: 0 
+[2026-09-19 02:19:48] 02_centrality.R complete. 

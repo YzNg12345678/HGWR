@@ -1,0 +1,15 @@
+"deliverable","path","exists"
+"Table 1: descriptives","outputs/tables/table1_descriptives.csv",TRUE
+"Shrinkage magnitude summary","outputs/tables/shrinkage_summary.csv",TRUE
+"NB IRR table (RES+COM)","outputs/tables/nb_irr_table.csv",TRUE
+"HGWR GLSW F-test + bootstrap results","outputs/tables/hgwr_glsw_results.csv",TRUE
+"Fit registry","logs/fit_registry.csv",TRUE
+"Robustness matrix","outputs/tables/robustness_matrix.csv",TRUE
+"Local condition number table","outputs/tables/local_condition_number.csv",TRUE
+"Residual Moran's I table","outputs/tables/residual_moran.csv",TRUE
+"Global VIF table","outputs/tables/global_vif.csv",TRUE
+"Yearly coefficient stability table","outputs/tables/yearly_coefficient_stability.csv",TRUE
+"Local coefficient surface maps","outputs/figures/local_coefficient_surfaces.png",TRUE
+"Local condition number map","outputs/figures/local_condition_number_map.png",TRUE
+"Raw vs EB rate scatter","outputs/figures/raw_vs_eb_scatter.png",TRUE
+"Yearly coefficient-stability plot","outputs/figures/yearly_coefficient_stability.png",TRUE

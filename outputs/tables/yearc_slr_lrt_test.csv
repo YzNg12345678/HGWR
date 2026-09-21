@@ -1,0 +1,3 @@
+"model","run_id","logLik_full_SLR","logLik_reduced_SLF","lr_stat","p_boundary_corrected","slr_var_year_c","slr_sd_year_c","fixed_coef_year_c","verdict"
+"RES","RES_robust_yearc_slf_20260921035933",3800.10756908851,3878.58916751174,-156.96319684646,1,0.368486609377471,0.607030978927328,-0.0423930206751642,"SLF sufficient (random slope not significant)"
+"COM","COM_robust_yearc_slf_20260921035956",1852.185381365,1993.31454396507,-282.258325200139,1,0.358416843936396,0.598679249629045,0.0262512956069238,"SLF sufficient (random slope not significant)"

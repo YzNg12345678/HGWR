@@ -1,0 +1,22 @@
+[2026-09-19 03:44:09] RES_yearly2021_20260919034349: bw=98 | runtime=20.1s 
+[2026-09-19 03:44:30] RES_yearly2022_20260919034409: bw=91 | runtime=20.6s 
+[2026-09-19 03:44:49] RES_yearly2023_20260919034430: bw=77 | runtime=19.1s 
+[2026-09-19 03:45:12] RES_yearly2025_20260919034449: bw=122 | runtime=22.4s 
+[2026-09-19 03:45:16] COM_yearly2021_20260919034512: bw=422.3188 | runtime=4.3s 
+[2026-09-19 03:45:36] COM_yearly2022_20260919034516: bw=158 | runtime=20.4s 
+[2026-09-19 03:45:52] COM_yearly2023_20260919034536: bw=397 | runtime=15.8s 
+[2026-09-19 03:45:57] COM_yearly2025_20260919034552: bw=422.3188 | runtime=4.4s 
+[2026-09-19 03:45:57] # A tibble: 8 × 5
+  model term                  mean_pairwise_cor mean_sd_across_years mean_level
+  <chr> <chr>                             <dbl>                <dbl>      <dbl>
+1 RES   Intercept                         0.649               0.0843    0.0639 
+2 RES   centrality_weighted               0.633               0.0405    0.0238 
+3 RES   pct_flats                         0.606               0.0574   -0.00420
+4 RES   residential_turnover              0.522               0.0542    0.0658 
+5 COM   Intercept                         0.762               0.152     0.520  
+6 COM   centrality_weighted               0.738               0.0574   -0.00815
+7 COM   pct_mixed_nondwelling             0.609               0.0544    0.00166
+8 COM   employment_density                0.611               0.0556    0.253   
+[2026-09-19 03:45:57] Yearly coefficient-stability plot written to outputs/figures/yearly_coefficient_stability.png 
+[2026-09-19 03:45:57] REMINDER for methods section: the pooled (1 + year_c | ward) fit's random slope captures ward-specific TREND IN THE OUTCOME only -- it does not and cannot test whether covariate effects changed over time, since no covariate is time-varying (plan sec9). This yearly-fits comparison is the only evidence this study has on temporal coefficient stability. 
+[2026-09-19 03:45:57] 07_yearly_fits.R complete. 

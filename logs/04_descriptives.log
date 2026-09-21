@@ -1,0 +1,20 @@
+[2026-09-19 02:23:08] 2026 confirmed excluded: 'recent' crime file only covers 202409 to 202608 -- 2026 would be Jan-Aug only (8/12 months), correctly excluded as trailing-partial. 
+[2026-09-19 02:23:08] Table 1 (descriptives) written to outputs/tables/table1_descriptives.csv 
+[2026-09-19 02:23:09] Distribution plots written to outputs/figures/. 
+[2026-09-19 02:23:11]    model                  term      vif
+1    RES   centrality_weighted 1.820817
+2    RES             pct_flats 3.532335
+3    RES  residential_turnover 2.710841
+4    RES     pct_social_rented 4.167240
+5    RES           deprivation 3.207223
+6    RES      resident_density 2.329117
+7    COM   centrality_weighted 1.803150
+8    COM pct_mixed_nondwelling 1.198325
+9    COM    employment_density 2.024736
+10   COM    pct_mixed_dwelling 2.520690
+11   COM      premises_density 3.184183
+12   COM           deprivation 1.210733 
+[2026-09-19 02:23:11] No global VIF > 5 -- no multicollinearity flag at this stage. 
+[2026-09-19 02:23:11] z-standardised covariates added (suffix _z): centrality_weighted, centrality_raw, centrality_local, pct_flats, residential_turnover, pct_social_rented, deprivation, resident_density, employment_density, premises_density, pct_mixed_dwelling, pct_mixed_nondwelling 
+[2026-09-19 02:23:11] Panel now: 43 columns, 2720 rows 
+[2026-09-19 02:23:11] 04_descriptives.R complete. 

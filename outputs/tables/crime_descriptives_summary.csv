@@ -1,0 +1,5 @@
+"variable","label","unit","mean","sd","min","median","max"
+"res_total","Residential burglary, total count","count (2021+2022+2023+2025)",214.822058823529,92.16495640256,0,199,532
+"res_eb_mean","Residential burglary, EB rate","mean EB-shrunk rate/dwelling, 4yr",0.0106415409009171,0.00293541703116248,0.00143352699265109,0.0102720141267521,0.0220905052988592
+"com_total","Commercial burglary, total count","count (2021+2022+2023+2025)",90.7294117647059,106.727628862165,3,67,1660
+"com_eb_mean","Commercial burglary, EB rate","mean EB-shrunk rate/premises, 4yr",0.202900333552297,0.176848304042701,0.00325009589460007,0.156387833373057,1.81923918852857

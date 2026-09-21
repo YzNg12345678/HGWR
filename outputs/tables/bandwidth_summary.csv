@@ -1,0 +1,4 @@
+"run_id","model","bandwidth_value","bandwidth_selection","kernel"
+"RES_pooled_20260919031942","RES",91.0035626533979,"CV","bisquared"
+"RES_pooled_20260919032133","RES",91.0035626533979,"CV","bisquared"
+"COM_pooled_20260919033053","COM",342.000020373861,"CV","bisquared"

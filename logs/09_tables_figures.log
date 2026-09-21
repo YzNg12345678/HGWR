@@ -1,0 +1,73 @@
+[2026-09-19 03:51:25] RES_robust_rawrate_20260919035125: bw=91.9587 runtime=17.2s 
+[2026-09-19 04:00:26] COM_robust_rawrate_20260919040026: bw=330 runtime=25.1s 
+[2026-09-19 04:05:03] RES_robust_centrality_raw_20260919040503: bw=91 runtime=24.5s 
+[2026-09-19 04:05:27] RES_robust_centrality_local_20260919040527: bw=90 runtime=24.4s 
+[2026-09-19 04:05:50] COM_robust_centrality_raw_20260919040550: bw=342 runtime=22.5s 
+[2026-09-19 04:05:58] COM_robust_centrality_local_20260919040558: bw=422.3188 runtime=7.8s 
+[2026-09-19 04:06:04] RES_robust_fixedbw_20260919040604: bw=342 (fixed, = COM's CV bw) runtime=6.1s 
+[2026-09-19 04:06:11] COM_robust_fixedbw_20260919040611: bw=91.0036 (fixed, = RES's CV bw) runtime=7.2s 
+[2026-09-19 04:06:11] Robustness check 'Denominator (COM): use-class counts vs VOA hereditaments' NOT RUN -- VOA hereditament data is not available locally (plan sec16 open decision #1, unresolved). Documented as a gap, not skipped silently. 
+[2026-09-19 04:06:11] Robustness check 'Temporal: pooled vs yearly fits' -- see outputs/tables/yearly_coefficient_stability.csv from 07_yearly_fits.R (mean pairwise correlation 0.52-0.76 across terms/models; not run again here). 
+[2026-09-19 04:06:11] # A tibble: 40 × 6
+   model variant                               term    p_ftest ftest_sig  p_boot
+   <chr> <chr>                                 <chr>     <dbl> <lgl>       <dbl>
+ 1 RES   EB rate, centrality_weighted, CV bw   Inte… 2.27e- 77 FALSE      0.0905
+ 2 RES   EB rate, centrality_weighted, CV bw   cent… 1.01e- 20 TRUE       0.628 
+ 3 RES   EB rate, centrality_weighted, CV bw   pct_… 2.98e- 19 TRUE       0.598 
+ 4 RES   EB rate, centrality_weighted, CV bw   resi… 1.92e-  7 TRUE       0.744 
+ 5 COM   EB rate, centrality_weighted, CV bw   Inte… 7.49e-111 FALSE      0.323 
+ 6 COM   EB rate, centrality_weighted, CV bw   cent… 3.99e-  7 TRUE       0.503 
+ 7 COM   EB rate, centrality_weighted, CV bw   pct_… 8.01e-  4 TRUE       0.338 
+ 8 COM   EB rate, centrality_weighted, CV bw   empl… 4.65e-  7 TRUE       0.492 
+ 9 RES   raw log-rate (robustness)             Inte… 1.25e- 74 FALSE      0.296 
+10 RES   raw log-rate (robustness)             cent… 4.51e- 23 TRUE       0.950 
+11 RES   raw log-rate (robustness)             pct_… 1.11e- 14 TRUE       0.955 
+12 RES   raw log-rate (robustness)             resi… 1.67e- 12 TRUE       0.990 
+13 COM   raw log-rate (robustness)             Inte… 2.14e- 42 FALSE      0.0251
+14 COM   raw log-rate (robustness)             cent… 2.02e- 12 TRUE       0.181 
+15 COM   raw log-rate (robustness)             pct_… 8.92e-  1 FALSE      0.688 
+16 COM   raw log-rate (robustness)             empl… 3.53e-  6 TRUE       0.286 
+17 RES   centrality_raw substituted (F-test o… Inte… 4.33e- 77 FALSE     NA     
+18 RES   centrality_raw substituted (F-test o… cent… 5.53e- 19 TRUE      NA     
+19 RES   centrality_raw substituted (F-test o… pct_… 7.20e- 19 TRUE      NA     
+20 RES   centrality_raw substituted (F-test o… resi… 7.24e-  8 TRUE      NA     
+21 RES   centrality_local substituted (F-test… Inte… 3.45e- 95 FALSE     NA     
+22 RES   centrality_local substituted (F-test… cent… 1.93e-  3 TRUE      NA     
+23 RES   centrality_local substituted (F-test… pct_… 5.78e- 15 TRUE      NA     
+24 RES   centrality_local substituted (F-test… resi… 1.42e- 10 TRUE      NA     
+25 COM   centrality_raw substituted (F-test o… Inte… 4.10e-117 FALSE     NA     
+26 COM   centrality_raw substituted (F-test o… cent… 8.52e-  5 TRUE      NA     
+27 COM   centrality_raw substituted (F-test o… pct_… 1.34e-  3 TRUE      NA     
+28 COM   centrality_raw substituted (F-test o… empl… 8.71e-  7 TRUE      NA     
+29 COM   centrality_local substituted (F-test… Inte… 6.41e- 95 FALSE     NA     
+30 COM   centrality_local substituted (F-test… cent… 1.00e+  0 FALSE     NA     
+31 COM   centrality_local substituted (F-test… pct_… 8.42e-  3 TRUE      NA     
+32 COM   centrality_local substituted (F-test… empl… 1.00e+  0 FALSE     NA     
+33 RES   fixed bw = COM's CV value (F-test on… Inte… 0         FALSE     NA     
+34 RES   fixed bw = COM's CV value (F-test on… cent… 9.60e-  9 TRUE      NA     
+35 RES   fixed bw = COM's CV value (F-test on… pct_… 8.84e- 84 TRUE      NA     
+36 RES   fixed bw = COM's CV value (F-test on… resi… 1.79e-  2 FALSE     NA     
+37 COM   fixed bw = RES's CV value (F-test on… Inte… 1.13e- 61 FALSE     NA     
+38 COM   fixed bw = RES's CV value (F-test on… cent… 6.13e- 23 TRUE      NA     
+39 COM   fixed bw = RES's CV value (F-test on… pct_… 7.02e- 10 TRUE      NA     
+40 COM   fixed bw = RES's CV value (F-test on… empl… 1.64e- 14 TRUE      NA      
+[2026-09-19 04:06:11] Raw vs EB rate scatter written to outputs/figures/raw_vs_eb_scatter.png 
+[2026-09-19 04:06:13] Local coefficient surface maps (all 6 local terms, labelled near-miss per concordance rule) written to outputs/figures/local_coefficient_surfaces.png 
+[2026-09-19 04:06:13] # A tibble: 14 × 3
+   deliverable                          path                              exists
+   <chr>                                <chr>                             <lgl> 
+ 1 Table 1: descriptives                outputs/tables/table1_descriptiv… TRUE  
+ 2 Shrinkage magnitude summary          outputs/tables/shrinkage_summary… TRUE  
+ 3 NB IRR table (RES+COM)               outputs/tables/nb_irr_table.csv   TRUE  
+ 4 HGWR GLSW F-test + bootstrap results outputs/tables/hgwr_glsw_results… TRUE  
+ 5 Fit registry                         logs/fit_registry.csv             TRUE  
+ 6 Robustness matrix                    outputs/tables/robustness_matrix… TRUE  
+ 7 Local condition number table         outputs/tables/local_condition_n… TRUE  
+ 8 Residual Moran's I table             outputs/tables/residual_moran.csv TRUE  
+ 9 Global VIF table                     outputs/tables/global_vif.csv     TRUE  
+10 Yearly coefficient stability table   outputs/tables/yearly_coefficien… TRUE  
+11 Local coefficient surface maps       outputs/figures/local_coefficien… TRUE  
+12 Local condition number map           outputs/figures/local_condition_… TRUE  
+13 Raw vs EB rate scatter               outputs/figures/raw_vs_eb_scatte… TRUE  
+14 Yearly coefficient-stability plot    outputs/figures/yearly_coefficie… TRUE   
+[2026-09-19 04:06:13] 09_tables_figures.R complete. 

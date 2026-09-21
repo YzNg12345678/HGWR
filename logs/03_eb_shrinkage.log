@@ -1,0 +1,12 @@
+[2026-09-19 02:21:33] EB sanity check passed: shrunken rate lies between raw rate and global mean for every ward-year, both outcomes. 
+[2026-09-19 02:21:33] Shrinkage magnitude by year written to outputs/tables/shrinkage_summary.csv 
+[2026-09-19 02:21:33] # A tibble: 4 × 5
+   year res_mean_abs_diff com_mean_abs_diff res_sd_ratio com_sd_ratio
+  <int>             <dbl>             <dbl>        <dbl>        <dbl>
+1  2021          0.000450            0.0390        0.867        0.395
+2  2022          0.000477            0.0348        0.840        0.512
+3  2023          0.000439            0.0470        0.868        0.396
+4  2025          0.000440            0.0332        0.846        0.563 
+[2026-09-19 02:21:33] COM shrinks harder than RES (expected, plan sec6): mean sd_ratio com = 0.467 vs res = 0.855 
+[2026-09-19 02:21:33] Panel updated with EB rates: 31 columns, 2720 rows 
+[2026-09-19 02:21:33] 03_eb_shrinkage.R complete. 

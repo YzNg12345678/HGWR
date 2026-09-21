@@ -1,0 +1,13 @@
+"model","term","vif"
+"RES","centrality_weighted",1.82081736702573
+"RES","pct_flats",3.53233457456027
+"RES","residential_turnover",2.71084138119277
+"RES","pct_social_rented",4.16723978791422
+"RES","deprivation",3.2072225531601
+"RES","resident_density",2.32911726644196
+"COM","centrality_weighted",1.80315017237084
+"COM","pct_mixed_nondwelling",1.19832521792839
+"COM","employment_density",2.02473619020574
+"COM","pct_mixed_dwelling",2.52068951801312
+"COM","premises_density",3.18418311924683
+"COM","deprivation",1.21073298050536
